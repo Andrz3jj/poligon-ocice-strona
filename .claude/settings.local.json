@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:maps.app.goo.gl)",
+      "WebSearch",
+      "WebFetch(domain:www.google.com)",
+      "PowerShell(foreach \\($c in 'python','py','node','npx'\\) { $p = \\(Get-Command $c -ErrorAction SilentlyContinue\\).Source; if \\($p\\) { Write-Output \"$c -> $p\" } else { Write-Output \"$c -> brak\" } })"
+    ]
+  }
+}
